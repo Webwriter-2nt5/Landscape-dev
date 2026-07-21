@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter);
+  color: #2D3B2E;
+  background-color: #F7F5EF;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-poppins);
+  font-weight: 700;
+}
+
+/* Utility: Accent bar decoration */
+.accent-bar {
+  @apply h-1 w-10 bg-accent rounded-full;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  @apply transition-all duration-500 ease-out;
+}
+
+/* Focus visible state for all interactive elements */
+:focus-visible {
+  @apply outline outline-2 outline-accent outline-offset-2;
+}
